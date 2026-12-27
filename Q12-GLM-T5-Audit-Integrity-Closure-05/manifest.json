@@ -1,0 +1,91 @@
+{
+  "task": "Q12-GLM-T5-AUDIT-INTEGRITY-CLOSURE-05",
+  "generated": "2026-12-26",
+  "isolated_output_dir": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-GLM-T5-Audit-Integrity-Closure-05",
+  "research_input": "Owner 指定公开固定材料（T5 站点 166 条按原始子目录路径全量获取核验、GLM 上轮审计站点 17 件、冻结 T4 矩阵）",
+  "scope_note": "只读补充审计。未运行任何 Q-12 数学算法、未触碰 T6 工作区、未修改任何历史交付/冻结包/生产文件。自我纠正登记：D-GLM-01（上轮 F-T5A-01 方法缺陷）。G-P2F-PROOF 维持 NOT PASS；完成后立即停止。",
+  "file_count": 16,
+  "files": [
+    {
+      "path": "00-READ-FIRST.md",
+      "bytes": 2248,
+      "sha256": "44dccc2aacfdf1f62c588c6dee8cdf04e35b1809112a48bfc802b8693d52f5f4"
+    },
+    {
+      "path": "01-T5-MANIFEST-RECONSTRUCTION.csv",
+      "bytes": 73911,
+      "sha256": "2b1f6ef7fc6b30f6374255f5b3c3287ea09a952da29c7df06bd200042519be98"
+    },
+    {
+      "path": "02-T5-MISSING-FILE-RECOVERY.md",
+      "bytes": 1992,
+      "sha256": "1980a8b7dfc72b7f069ac7b020c0c5ab16dfe48443cb26128f7c60d9920617ec"
+    },
+    {
+      "path": "03-T5-FILE-INTEGRITY-RESULTS.csv",
+      "bytes": 35262,
+      "sha256": "0401042296d10ed9a8b9fc4bed74c2ff70e3c484a0d354c503e3d752297b97b1"
+    },
+    {
+      "path": "04-216-OBLIGATION-RECHECK-FINAL.csv",
+      "bytes": 100957,
+      "sha256": "d1c9d7b36ef603532f133e6015c0c34731159c52ac4b9d48b94fc20d03b37b09"
+    },
+    {
+      "path": "05-216-OBLIGATION-DIFFERENCES.csv",
+      "bytes": 34422,
+      "sha256": "996260dc2138827d6a7927018a356e4c5c7f14ba1fefc6e76a214386c0e27aed"
+    },
+    {
+      "path": "06-L1-L5-RECALCULATION.md",
+      "bytes": 1713,
+      "sha256": "fe86f2e3cb0b15bb6cf0340e51fbf3f8a89e9ad9659474676b1d08701553a954"
+    },
+    {
+      "path": "07-GLM-17-FILE-INTEGRITY-RECHECK.csv",
+      "bytes": 3066,
+      "sha256": "62eb4ebec7e184455daa57deb36b054e14c2a7ee846cc4b0e33aa0d462136efc"
+    },
+    {
+      "path": "08-GLM-DELIVERY-SELF-CONSISTENCY.md",
+      "bytes": 2107,
+      "sha256": "c3501a892f10433d1595f853780cb9959b20f43079b88d9bd2588a0a460bf315"
+    },
+    {
+      "path": "09-GLM-ISOLATION-EVIDENCE-AUDIT.md",
+      "bytes": 3081,
+      "sha256": "88eea82c2e1196e79f52bd812b1764d5064b03c1b1b4ebb96dcdc3ce9c18bb99"
+    },
+    {
+      "path": "10-T5-CONCLUSION-TRACEABILITY.csv",
+      "bytes": 2287,
+      "sha256": "faa07cd3a2daafab4939bf5060046b208c18607f448c199da2cc94f583f75db5"
+    },
+    {
+      "path": "11-AUDIT-DEFECT-AND-COUNTEREXAMPLE-REGISTER.md",
+      "bytes": 1482,
+      "sha256": "e6cfdceee0049a1912f7eafc8175426fed547e83bbe6c6a43bbd942a8c599029"
+    },
+    {
+      "path": "12-UNVERIFIED-AND-BLOCKED-REGISTER.md",
+      "bytes": 1617,
+      "sha256": "2117e63b1b9628d852be2e9bd85b55eed277ef6f6c05ab7236fd9526fc6aeb12"
+    },
+    {
+      "path": "13-FINAL-AUDIT-CREDIBILITY-REPORT.md",
+      "bytes": 3177,
+      "sha256": "3f3e8dd343659b8d688b674e003760cf9b0ae0e35d460755c8a3f5782d643589"
+    },
+    {
+      "path": "14-FINAL-GATE-VERDICT.md",
+      "bytes": 1838,
+      "sha256": "92a02f9d21779e167889adbaf0a7f2f85e560c35063c9cbbd3a44196aa7b3e21"
+    },
+    {
+      "path": "15-INDEPENDENT-VERIFICATION-LOG.md",
+      "bytes": 1356,
+      "sha256": "b1018876f1007826ed1758d8e16ad5a5d88b90e665b63b2296da72821264e184"
+    }
+  ],
+  "self_note": "manifest.json 与 SHA256SUMS.txt 自身不含于文件清单（自指排除边界已声明）。"
+}

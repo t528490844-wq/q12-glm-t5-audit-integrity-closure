@@ -1,0 +1,13 @@
+conclusion_id,final_conclusion,math_gap_or_obligation,audit_file,primary_evidence,evidence_sha_or_note,reasoning_chain,chain_status
+C1,G-P2F-PROOF=NOT PASS,四项UG缺口+L4/L5=0+3接口未实现,14-FINAL-GATE-VERDICT.md(T5audit-04),T4 15-gate-audit.json + T5 07 md,快照SHA记录在案,14门禁逐项有据->无放行依据,完整
+C2,TORSO案例级闭环/全域NOT-PROVEN,UG-TORSO-01,02-TORSO-INDEPENDENT-AUDIT.md(T5audit-04),T5 02/03 md+15cases result,输入SHA 4de0e8a3..,15/15证书级+4项最小缺口,完整
+C3,HEAD次数界PROVEN/全参数族NOT-PROVEN,UG-HEAD-01,03-HEAD-INDEPENDENT-AUDIT.md(T5audit-04),T5 04 md+t5_head_independent.py,见T5快照SHA,独立构造修复T4缺陷+12组特化≠全族,完整
+C4,CLAV I0恒等式PROVEN/Γ算法NOT-PROVEN,UG-CLAV-01,04-CLAV-INDEPENDENT-AUDIT.md(T5audit-04),T5 05 md+t5_clav_stratification.py,见T5快照SHA,10状态机检+九项判定分层,完整
+C5,HAND镜像PROVEN/palm条件性维持,UG-HAND-01,05-HAND-LR-INDEPENDENT-AUDIT.md(T5audit-04),T5 06 md+t5_hand_symmetry_and_capsules.py,见T5快照SHA,显式等距引理+4.35E-17量化,完整
+C6,组合层NOT-PROVEN,WRISTxFOREARM无处置,06-18-PARTS-COMPOSITION-AUDIT.md(T5audit-04),T4 09 md+T2组合电池(夹具),见T4快照SHA,6协议未验证+无点名处置,完整
+C7,216分布216/60/216/0/0,L1-L5五级,04-216-OBLIGATION-RECHECK-FINAL.csv(本轮),冻结T4矩阵json,T4清单SHA在案,逐格复算+三方差异NONE,完整
+C8,门禁分布{1,6,3,1,3},14项,08-14-GATE-INDEPENDENT-RECHECK.md(T5audit-04),T4 15 md/json+T5 07 md,快照SHA在案,逐项有据无放行,完整
+C9,T5-FROZEN-01自指漂移记录,冻结包一致性,T5 01 md+GLM F-R4A-01互证,双方独立实测同SHA,02b11e6b../1ce622d8..,两独立方同发现,完整
+C10,166/166 manifest VERIFIED_EXACT(本轮),资料完整性,01-T5-MANIFEST-RECONSTRUCTION.csv(本轮),本轮逐条下载实测,全部166条SHA匹配,子目录路径纠正上轮方法缺陷,完整
+C11,上轮17件交付17/17 MATCH(本轮),GLM交付真实性,07-GLM-17-FILE-INTEGRITY-RECHECK.csv(本轮),站点vs本地逐字节,本轮实测SHA双列,自洽+可追溯,完整
+C12,隔离六项PROVEN/离线时段UNVERIFIED,工作区隔离,09-GLM-ISOLATION-EVIDENCE-AUDIT.md(本轮),命令与写路径枚举,本线程记录,可枚举无开发区访问,完整
